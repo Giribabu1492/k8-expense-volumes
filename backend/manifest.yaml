@@ -32,7 +32,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: joindevops/backend:1.0.0
+        image: giri1492/backend:1.0.0
         envFrom:
         - configMapRef:
             name: backend
